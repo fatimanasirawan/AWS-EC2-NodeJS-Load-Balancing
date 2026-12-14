@@ -371,9 +371,6 @@ pair of requests will alternate exactly between the two instances.
 
 ## Screenshots
 
-Add your own screenshots to the `screenshots/` folder and use the
-filenames below. Remove or rename any entries that you do not include.
-
   ------------------------------------------------------------------------------------
   Screenshot              Suggested filename                   What it should
                                                                demonstrate
@@ -402,8 +399,6 @@ filenames below. Remove or rename any entries that you do not include.
   ALB browser test        `08-load-balancing-test.png`         Response received
                                                                through ALB DNS
   ------------------------------------------------------------------------------------
-
-Example Markdown to display a screenshot:
 
 ``` markdown
 ![Target group showing healthy instances](screenshots/05-target-group-healthy.png)
